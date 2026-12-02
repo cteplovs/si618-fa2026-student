@@ -452,8 +452,8 @@ def question(mo):
 
 @app.cell
 def step1_choose():
-    # Step 1: choose your plot by editing the four lines below, then save the notebook, so that
-    # your choice is in the file you upload. Use the column names from the table under The data.
+    # Step 1: choose your plot by editing the four lines below. Use the column names from the
+    # table under The data.
     my_kind = "scatter"         # "scatter", "hexbin", "histogram" or "box"
     my_x = "debt_median"        # the column across the bottom; a box plot does not use it
     my_y = "earn_median_4yr"    # the column up the side; a histogram does not use it
@@ -560,73 +560,9 @@ def step5_intro(mo):
     mo.md(r"""
     ### Step 5: your answer
 
-    Write your answer in the cell under each prompt, replacing the placeholder text, in your own
-    words and with the numbers from your own checks. Then save the notebook and upload your copy
-    of `SI_618_14_Generative_AI.py` to *In-class 14* on Canvas before the end of class.
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-def step5_prompt_claims(mo):
-    mo.md(r"""
-    **Your plot, and which of the LLM's claims about it held up when you checked them, with the numbers from your checks**
-    """)
-    return
-
-
-@app.cell
-def step5_answer_claims(mo):
-    mo.md(r"""
-    *Replace this line with your answer.*
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-def step5_prompt_unchecked(mo):
-    mo.md(r"""
-    **The claims you could not check from these data, and what the description said, or did not say, about the programs your plot leaves out**
-    """)
-    return
-
-
-@app.cell
-def step5_answer_unchecked(mo):
-    mo.md(r"""
-    *Replace this line with your answer.*
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-def step5_prompt_office(mo):
-    mo.md(r"""
-    **What you would tell the communications office about relying on an LLM's descriptions of these plots**
-    """)
-    return
-
-
-@app.cell
-def step5_answer_office(mo):
-    mo.md(r"""
-    *Replace this line with your answer.*
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-def step5_prompt_limitation(mo):
-    mo.md(r"""
-    **One limitation of your answer**
-    """)
-    return
-
-
-@app.cell
-def step5_answer_limitation(mo):
-    mo.md(r"""
-    *Replace this line with your answer.*
+    Before the end of class, submit one sentence to *In-class 14* on Canvas that names one claim
+    the LLM made about your plot that did not hold up when you checked it against the data, or
+    says that every claim held up.
     """)
     return
 
